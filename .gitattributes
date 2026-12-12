@@ -1,0 +1,10 @@
+# videos: binarios, sem diff e sem conversao de fim de linha (sem Git LFS)
+*.mp4 binary
+*.mkv binary
+*.avi binary
+*.mov binary
+*.webm binary
+*.opv binary
+*.ps1 text eol=crlf
+*.md text eol=lf
+indice.txt text eol=lf
