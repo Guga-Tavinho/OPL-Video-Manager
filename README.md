@@ -63,6 +63,11 @@ Para o vídeo ficar bom no PS2: 320×240 ou maior, de 20 a 60 s, sem tela preta 
 
 ## Primeiro envio (para o dono do repositório)
 
+1. Em <https://github.com/new>, crie o repositório `Tavinho-PS2-Videos` **vazio**: público e sem README,
+   licença ou .gitignore.
+2. Na pasta do repositório, rode o script de envio. Na primeira vez, o Git abre o navegador para você entrar
+   na conta do GitHub.
+
 O GitHub recusa um push maior que 2 GB, então os vídeos já estão em commits de até ~1 GB. O script envia um
 por vez e, se a conexão cair, continua de onde parou:
 
