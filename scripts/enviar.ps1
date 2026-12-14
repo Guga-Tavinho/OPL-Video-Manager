@@ -5,7 +5,7 @@
 # onde parou.
 #
 # uso (na raiz do repositorio):
-#   powershell -ExecutionPolicy Bypass -File scripts\enviar.ps1 https://github.com/Guga-Tavinho/Tavinho-PS2-Videos.git
+#   powershell -ExecutionPolicy Bypass -File scripts\enviar.ps1 https://github.com/Guga-Tavinho/OPL-Video-Manager.git
 # (o endereco so e necessario na primeira vez)
 param([string]$Url)
 $ErrorActionPreference = 'Stop'

@@ -1,4 +1,4 @@
-# Tavinho PS2 Videos
+# OPL Video Manager
 
 Vídeos curtos de apresentação de **jogos de PlayStation 2**, para o menu do **OPL (Open PS2 Loader)** com vídeos.
 Na lista de jogos do OPL modificado, **R3** troca a capa pelo vídeo do jogo, que toca em loop com som, e **L3**
@@ -39,9 +39,9 @@ próprio; este README ganha o link quando ele for publicado.
 
 ## Para programas: como achar e baixar um vídeo
 
-- **Lista**: `https://raw.githubusercontent.com/Guga-Tavinho/Tavinho-PS2-Videos/main/indice.txt`. É um arquivo
+- **Lista**: `https://raw.githubusercontent.com/Guga-Tavinho/OPL-Video-Manager/main/indice.txt`. É um arquivo
   só, sem o limite de 60 consultas por hora da API do GitHub.
-- **Download**: `https://raw.githubusercontent.com/Guga-Tavinho/Tavinho-PS2-Videos/main/<caminho do indice>`,
+- **Download**: `https://raw.githubusercontent.com/Guga-Tavinho/OPL-Video-Manager/main/<caminho do indice>`,
   com espaços e parênteses codificados (`%20`, `%28`, `%29`).
 - **Associar ao jogo**: compare o título do jogo com o nome do arquivo sem a região, ignorando maiúsculas,
   pontuação e artigos (`The`, `A`). Exemplo: `Bard's Tale, The (USA)` → `bardstale`. Use a região
@@ -63,7 +63,7 @@ Para o vídeo ficar bom no PS2: 320×240 ou maior, de 20 a 60 s, sem tela preta 
 
 ## Primeiro envio (para o dono do repositório)
 
-1. Em <https://github.com/new>, crie o repositório `Tavinho-PS2-Videos` **vazio**: público e sem README,
+1. Em <https://github.com/new>, crie o repositório `OPL-Video-Manager` **vazio**: público e sem README,
    licença ou .gitignore.
 2. Na pasta do repositório, rode o script de envio. Na primeira vez, o Git abre o navegador para você entrar
    na conta do GitHub.
@@ -72,7 +72,7 @@ O GitHub recusa um push maior que 2 GB, então os vídeos já estão em commits 
 por vez e, se a conexão cair, continua de onde parou:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts\enviar.ps1 https://github.com/Guga-Tavinho/Tavinho-PS2-Videos.git
+powershell -ExecutionPolicy Bypass -File scripts\enviar.ps1 https://github.com/Guga-Tavinho/OPL-Video-Manager.git
 ```
 
 Os vídeos são guardados direto no git, sem Git LFS: o LFS gratuito tem só 1 GB de espaço e de banda por mês.
