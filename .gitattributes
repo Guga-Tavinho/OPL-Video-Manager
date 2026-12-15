@@ -8,3 +8,5 @@
 *.ps1 text eol=crlf
 *.md text eol=lf
 indice.txt text eol=lf
+*.ELF binary
+*.elf binary

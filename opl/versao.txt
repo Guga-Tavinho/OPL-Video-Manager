@@ -1,0 +1,7 @@
+# OPL com videos: lido pelo Multi Tools OPL (gerado por scripts\publicar_opl.ps1)
+versao=1.1.0-videos
+data=2026-12-11
+arquivo=OPNPS2LD.ELF
+tamanho=3578908
+sha256=28d184a6741e02a91d4dc18ba26d92ede4b5208c40edb503007cba4202cc3f13
+notas=L3/R3 alternam entre capa e video no menu; opcoes de video em Configuracoes > Audio

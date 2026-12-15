@@ -5,6 +5,7 @@ Na lista de jogos do OPL modificado, **R3** troca a capa pelo vídeo do jogo, qu
 volta para a capa.
 
 São **3.582 vídeos**, um por jogo ou disco, com cerca de **11,5 GB** no total.
+O OPL modificado está na pasta [`opl/`](#o-opl-com-vídeos).
 
 | | |
 |---|---|
@@ -14,6 +15,33 @@ São **3.582 vídeos**, um por jogo ou disco, com cerca de **11,5 GB** no total.
 | Lista | [`indice.txt`](indice.txt): `caminho|tamanho` de cada vídeo |
 
 Exemplo: [`videos/R/Resident Evil 4 (USA).mp4`](videos/R/Resident%20Evil%204%20(USA).mp4)
+
+## O OPL com vídeos
+
+A pasta [`opl/`](opl) tem o **OPL modificado** que toca esses vídeos: o
+[Open PS2 Loader v1.1.0](https://github.com/ps2homebrew/open-ps2-loader) com o vídeo do jogo no menu.
+
+| Arquivo | O que é |
+|---|---|
+| [`opl/OPNPS2LD.ELF`](opl/OPNPS2LD.ELF) | o OPL, pronto para o PS2 |
+| [`opl/versao.txt`](opl/versao.txt) | versão, tamanho e SHA-256, que o Multi Tools OPL usa para saber se o OPL do pendrive/HD está atualizado |
+| [`opl/LICENSE`](opl/LICENSE) | licença do OPL (Academic Free License 3.0) |
+
+- Na lista de jogos, **R3** troca a capa pelo vídeo, que toca em loop com som, e **L3** volta para a capa.
+- Em **Configurações → Áudio** há as opções *Vídeos dos Jogos*, *Som dos Vídeos* e *Volume dos Vídeos*.
+- O vídeo é lido da pasta `ART` do dispositivo, como `ART/SLUS_211.34_VID.opv`, ao lado da capa.
+
+**Instalar:** no Multi Tools OPL, use **Instalar OPL**. Ele baixa o OPL daqui, confere o SHA-256 e copia para o
+pendrive (`mass:/OPNPS2LD.ELF`) ou para o HD do PS2 (`hdd0:/+OPL/OPNPS2LD.ELF`). No PS2, abra pelo wLaunchELF,
+ou aponte o FMCB/PS2BBL para esse arquivo. À mão, basta copiar o `OPNPS2LD.ELF`, como o OPL original.
+
+**Publicar uma versão nova** (dono do repositório):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\publicar_opl.ps1 -Elf ..\build\OPNPS2LD.ELF -Versao 1.1.1-videos
+```
+
+Depois faça o commit e o push. Na próxima verificação, o Multi Tools OPL oferece **Atualizar OPL**.
 
 ## Como usar
 
